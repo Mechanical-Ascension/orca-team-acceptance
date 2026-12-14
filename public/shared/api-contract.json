@@ -1,0 +1,8 @@
+{
+  "service": "orca-team-preview-acceptance",
+  "endpoints": [
+    { "method": "GET", "path": "/api/health", "description": "实际运行模式、固定提交、部署 ID 和启动时间" },
+    { "method": "GET", "path": "/api/materials", "description": "本项目合成资料的相对地址" }
+  ],
+  "writes": "本项目不保存成员输入；共享标注由 Orca 管理。"
+}

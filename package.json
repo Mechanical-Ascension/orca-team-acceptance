@@ -1,0 +1,14 @@
+{
+  "name": "orca-team-preview-acceptance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "dev": "node server/index.mjs --dev",
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test test/server.test.mjs"
+  },
+  "devDependencies": { "vite": "8.4.2" }
+}
