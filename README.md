@@ -49,4 +49,6 @@ npm start
 
 worker 已提供 `PORT`、`HOST=127.0.0.1`、`ORCA_PREVIEW_ID`、`ORCA_PREVIEW_COMMIT`。构建把 commit 写入未跟踪的 `dist/release.json`；启动时若构建 commit 与部署 commit 不符则失败。服务根路径返回真实前端，`GET /api/health` 返回后端状态；原生部署代理仍负责可信的部署响应头与成员访问控制。
 
-`PreviewReleasePolicy.checks` 应绑定本仓库第一次真实 CI 后读取的 check 名称 `acceptance` 和 GitHub App ID，不能编造 ID。维护者的 Orca membership 与 GitHub 用户 ID 也由真实身份核对。此目录尚未创建 Git 仓库、远程、PR 或服务器服务。
+本仓库为 [Mechanical-Ascension/orca-team-acceptance](https://github.com/Mechanical-Ascension/orca-team-acceptance)，团队分支为 `main`，维护者为 `Mechanical-Ascension`。真实 GitHub CI 的 check 名称为 `acceptance`，GitHub Actions App ID 已核对为 `15368`；维护者 GitHub 用户 ID 已核对为 `367893578`。部署前仍须将它与真实 Orca 项目成员身份绑定。
+
+仓库仅用于合成项目验收。CI 通过不等于 Orca 协作版发布成功；真实跨成员 PR 审批、服务器部署与 A1/A2 公网联调仍需单独记录。
